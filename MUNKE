@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoldMUNKE Official</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #0f1717; /* Deep jungle dark green/black */
+            color: #ffffff;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #ffd700; /* Gold border */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        img {
+            width: 180px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 3px solid #008080; /* Teal border */
+        }
+        h1 {
+            color: #ffd700; /* Gold text */
+            margin: 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #008080;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #ffd700;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="logo.png" alt="GoldMUNKE">
+        <h1>GoldMUNKE</h1>
+        <p>Elite Community. Rare Vibes.</p>
+        <a href="#" class="btn">ENTER THE TRIBE</a>
+    </div>
+</body>
+</html>
